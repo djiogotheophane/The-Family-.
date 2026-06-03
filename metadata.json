@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The Family - Restaurant Thaï",
+  "description": "Site web premium et immersif pour le restaurant thaïlandais authentique The Family au cœur de Bangkok (Phra Nakhon).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

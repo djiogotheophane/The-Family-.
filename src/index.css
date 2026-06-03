@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-blue: #0E3B68; /* Elegant royal sapphire blue */
+  --brand-green: #14532D; /* Emerald jade green */
+  --brand-red: #A30F0F; /* Imperial crimson ruby red */
+  --brand-gold: #AC7A1E; /* High-contrast elegant brass gold */
+  --brand-beige: #1C1914; /* Royal charcoal-brown text */
+  --brand-dark: #FAF8F4; /* Immersive warm sand-linen white */
+  --brand-charcoal: #FFFFFF; /* Pure clean solid white surfaces */
+  --text-primary: #1C1914;
+  --text-muted: rgba(28, 25, 20, 0.6);
+  --scroller-track: #FAF8F4;
+}
+
+/* Cosmic Velvet Dark Mode Override */
+.dark {
+  --brand-blue: #3B82F6; /* Luminous sapphire blue */
+  --brand-green: #10B981; /* Luminous emerald/mint green */
+  --brand-red: #EF4444; /* Bright ruby red */
+  --brand-gold: #D4AF37; /* Luminous royal gold */
+  --brand-beige: #F5E6C8; /* Classic warm cream text */
+  --brand-dark: #070B13; /* Deep midnight-sapphire black */
+  --brand-charcoal: #111827; /* Rich dark-indigo slate cards */
+  --text-primary: #F5E6C8;
+  --text-muted: rgba(245, 230, 200, 0.6);
+  --scroller-track: #070B13;
+}
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Premium Royal Palette */
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-red: var(--brand-red);
+  --color-brand-green: var(--brand-green);
+  --color-brand-beige: var(--brand-beige);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-charcoal: var(--brand-charcoal);
+  
+  --animate-gold-pulse: goldPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-fade-in-up: fadeInUp 0.6s ease-out forwards;
+}
+
+@keyframes goldPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .85; transform: scale(1.02); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom premium ambient styles */
+::selection {
+  background-color: var(--brand-gold);
+  color: var(--brand-dark);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scroller-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8962D;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-brand-dark);
+  color: var(--color-brand-beige);
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
